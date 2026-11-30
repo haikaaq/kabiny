@@ -1,7 +1,7 @@
 {
  "start": "2026-11-15",
- "updated": "2026-11-29",
- "checks": [["2026-11-15",258,373],["2026-11-16",273,373],["2026-11-17",261,373],["2026-11-18",237,373],["2026-11-19",333,373],["2026-11-20",287,359],["2026-11-21",312,359],["2026-11-22",312,359],["2026-11-23",359,359],["2026-11-24",359,359],["2026-11-25",359,359],["2026-11-26",359,359],["2026-11-27",359,359],["2026-11-28",355,359],["2026-11-29",355,359]],
+ "updated": "2026-11-30",
+ "checks": [["2026-11-15",258,373],["2026-11-16",273,373],["2026-11-17",261,373],["2026-11-18",237,373],["2026-11-19",333,373],["2026-11-20",287,359],["2026-11-21",312,359],["2026-11-22",312,359],["2026-11-23",359,359],["2026-11-24",359,359],["2026-11-25",359,359],["2026-11-26",359,359],["2026-11-27",359,359],["2026-11-28",355,359],["2026-11-29",355,359],["2026-11-30",355,359]],
  "items": {
   "inflow-1": {"c":"inflow","model":"Inflow One (глухая, прямая)","cls":"1","url":"https://inflow-office.ru/","p":[["2026-11-15",325000]]},
   "inflow-2": {"c":"inflow","model":"Inflow One (глухая, скруглённая)","cls":"1","url":"https://inflow-office.ru/","p":[["2026-11-15",343000]]},
@@ -185,7 +185,7 @@
   "str-127": {"c":"str","model":"Телефонная будка звукоизоляционная WOOD","cls":"1","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/telefonnaya_budka_zvukoizolyatsionnaya_wood/","p":[["2026-11-15",458000]]},
   "str-128": {"c":"str","model":"Мобильные шумоизоляционные кабины для переговоров","cls":"1","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/mobilnye_shumoizolyatsionnye_kabiny_dlya_peregovorov/","p":[["2026-11-15",395000]]},
   "str-134": {"c":"str","model":"Мобильная кабина для переговоров","cls":"1","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/mobilnaya_kabina_dlya_peregovorov/","p":[["2026-11-15",145000]]},
-  "str-135": {"c":"str","model":"Шумоизоляционная кабина двухместная ДУЭТ","cls":"2","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/shumoizolyatsionnaya_kabina_dvukhmestnaya_duet/","p":[["2026-11-15",385000]]},
+  "str-135": {"c":"str","model":"Шумоизоляционная кабина двухместная ДУЭТ","cls":"2","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/shumoizolyatsionnaya_kabina_dvukhmestnaya_duet/","p":[["2026-11-15",385000],["2026-11-30",420000]]},
   "str-136": {"c":"str","model":"Телефонная кабина PR","cls":"1","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/telefonnaya_kabina_pr_/","p":[["2026-11-15",145000]]},
   "str-137": {"c":"str","model":"Шумоизоляционная кабина ALUM","cls":"1","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/shumoizolyatsionnaya_kabina_alum/","p":[["2026-11-15",450000]]},
   "str-139": {"c":"str","model":"Звукоизолирующая кабина ALUM","cls":"1","url":"https://www.str-ltd.ru/catalog/shumoizolyatsionnye_kabiny/zvukoizoliruyushchaya_kabina_alum/","p":[["2026-11-15",458000]]},
